@@ -5,4 +5,5 @@ edition = "2024"
 
 [dependencies]
 heed = "0.22"
+ouroboros = "0.18.5"
 serde = { version = "1.0.228", features = ["derive"] }
